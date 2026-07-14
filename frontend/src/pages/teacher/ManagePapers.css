@@ -1,0 +1,116 @@
+.manage-papers-page {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      #312e81,
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      #0891b2,
+      transparent 30%
+    ),
+    #020617;
+
+  color: white;
+}
+
+.back-btn {
+
+  padding: 14px 28px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  margin-bottom: 40px;
+}
+
+.manage-papers-header {
+
+  margin-bottom: 50px;
+}
+
+.manage-papers-header h1 {
+
+  font-size: 3rem;
+
+  margin-bottom: 10px;
+}
+
+.manage-papers-header p {
+
+  color: #cbd5e1;
+
+  font-size: 1.1rem;
+}
+
+.manage-papers-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit,
+      minmax(300px, 1fr));
+
+  gap: 30px;
+}
+
+.paper-card {
+
+  background:
+    rgba(255,255,255,0.08);
+
+  border:
+    1px solid
+    rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(14px);
+
+  border-radius: 24px;
+
+  padding: 35px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.paper-card:hover {
+
+  transform: translateY(-5px);
+
+  border-color: #38bdf8;
+}
+
+.paper-card h2 {
+
+  font-size: 2rem;
+
+  margin-bottom: 18px;
+}
+
+.paper-card p {
+
+  color: #cbd5e1;
+
+  line-height: 1.8;
+}

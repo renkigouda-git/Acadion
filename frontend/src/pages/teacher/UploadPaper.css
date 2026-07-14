@@ -1,0 +1,96 @@
+.upload-page {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 40px;
+
+  background:
+    radial-gradient(circle at top left,
+      #312e81,
+      transparent 30%),
+    radial-gradient(circle at bottom right,
+      #0891b2,
+      transparent 30%),
+    #020617;
+}
+
+.upload-card {
+
+  width: 100%;
+
+  max-width: 600px;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  background:
+    rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(14px);
+
+  color: white;
+}
+
+.upload-card h1 {
+
+  margin-bottom: 10px;
+
+  font-size: 2.5rem;
+}
+
+.upload-card p {
+
+  margin-bottom: 30px;
+
+  color: #cbd5e1;
+}
+
+.upload-form {
+
+  display: grid;
+
+  gap: 18px;
+}
+
+.upload-form input {
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background:
+    rgba(255,255,255,0.08);
+
+  color: white;
+}
+
+.upload-form button {
+
+  padding: 16px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+
+  color: white;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}

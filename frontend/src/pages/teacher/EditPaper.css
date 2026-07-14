@@ -1,0 +1,161 @@
+.edit-paper-page {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background:
+    radial-gradient(circle at top left,
+      #312e81,
+      transparent 30%),
+    radial-gradient(circle at bottom right,
+      #0891b2,
+      transparent 30%),
+    #020617;
+
+  color: white;
+}
+
+.back-btn {
+
+  padding: 14px 24px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+
+  color: white;
+
+  cursor: pointer;
+
+  margin-bottom: 30px;
+}
+
+.edit-paper-header h1 {
+
+  font-size: 3rem;
+
+  margin-bottom: 30px;
+}
+
+.paper-info {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit,
+      minmax(250px,1fr));
+
+  gap: 20px;
+
+  margin-bottom: 40px;
+}
+
+.paper-info input {
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid #334155;
+
+  background: #0f172a;
+
+  color: white;
+}
+
+.questions-section {
+
+  display: grid;
+
+  gap: 25px;
+}
+
+.question-card {
+
+  background:
+    rgba(255,255,255,0.08);
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  display: grid;
+
+  gap: 15px;
+}
+
+.question-card input,
+.question-card textarea {
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  border: 1px solid #334155;
+
+  background: #0f172a;
+
+  color: white;
+}
+
+.question-card textarea {
+
+  min-height: 120px;
+
+  resize: vertical;
+}
+
+.editor-actions {
+
+  display: flex;
+
+  gap: 20px;
+
+  margin-top: 40px;
+}
+
+.add-btn,
+.save-btn,
+.delete-question-btn {
+
+  padding: 14px 24px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.add-btn,
+.save-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+}
+
+.delete-question-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #ef4444,
+      #f97316
+    );
+}

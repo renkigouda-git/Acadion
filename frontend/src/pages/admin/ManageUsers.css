@@ -1,0 +1,159 @@
+.manage-users-page {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background:
+    radial-gradient(circle at top left,
+      #312e81,
+      transparent 30%),
+    radial-gradient(circle at bottom right,
+      #0891b2,
+      transparent 30%),
+    #020617;
+
+  color: white;
+}
+
+.back-btn {
+
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  margin-bottom: 35px;
+}
+
+.manage-users-header {
+
+  margin-bottom: 40px;
+}
+
+.manage-users-header h1 {
+
+  font-size: 3rem;
+
+  margin-bottom: 10px;
+}
+
+.manage-users-header p {
+
+  color: #cbd5e1;
+}
+
+.users-section {
+
+  margin-bottom: 60px;
+}
+
+.users-section h2 {
+
+  margin-bottom: 20px;
+
+  font-size: 2rem;
+}
+
+.table-container {
+
+  overflow-x: auto;
+
+  background: rgba(255,255,255,0.06);
+
+  border-radius: 22px;
+
+  padding: 20px;
+
+  backdrop-filter: blur(14px);
+}
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+th {
+
+  text-align: left;
+
+  padding: 18px;
+
+  color: #38bdf8;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.1);
+}
+
+td {
+
+  padding: 18px;
+
+  color: #e2e8f0;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.06);
+
+  vertical-align: top;
+}
+
+.action-btns {
+
+  display: flex;
+
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  color: white;
+
+  font-size: 0.85rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.edit-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #06b6d4
+    );
+}
+
+.delete-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #ef4444,
+      #f97316
+    );
+}

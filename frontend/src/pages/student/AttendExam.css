@@ -1,0 +1,155 @@
+.attend-page {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background:
+    radial-gradient(circle at top left,
+      #312e81,
+      transparent 30%),
+    radial-gradient(circle at bottom right,
+      #0891b2,
+      transparent 30%),
+    #020617;
+
+  color: white;
+}
+
+.attend-header {
+
+  margin-bottom: 35px;
+}
+
+.student-id-box {
+
+  margin-bottom: 30px;
+}
+
+.student-id-box label {
+
+  display: block;
+
+  margin-bottom: 8px;
+}
+
+.student-id-box input {
+
+  width: 300px;
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  background: rgba(255,255,255,0.08);
+
+  color: white;
+}
+
+.question-list {
+
+  display: grid;
+
+  gap: 25px;
+}
+
+.question-card {
+
+  background: rgba(255,255,255,0.08);
+
+  border-radius: 22px;
+
+  padding: 30px;
+
+  backdrop-filter: blur(14px);
+}
+
+.question-meta {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 18px;
+}
+
+.question-meta strong,
+.question-meta span {
+
+  background: #1e293b;
+
+  padding: 6px 10px;
+
+  border-radius: 8px;
+}
+
+.question-card p {
+
+  margin-bottom: 18px;
+
+  line-height: 1.8;
+}
+
+.question-card textarea {
+
+  width: 100%;
+
+  min-height: 150px;
+
+  padding: 16px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  resize: vertical;
+
+  background: #0f172a;
+
+  color: white;
+}
+
+.submit-btn {
+
+  margin-top: 30px;
+
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4f46e5,
+      #06b6d4
+    );
+
+  color: white;
+
+  font-size: 1rem;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.loading {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #020617;
+
+  color: white;
+}
